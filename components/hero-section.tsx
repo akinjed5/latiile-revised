@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-
+import Link from "next/link";
 export function HeroSection() {
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-16 md:pt-20">
@@ -15,12 +15,12 @@ export function HeroSection() {
             tailored to your individual needs and lifestyle.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button className="bg-emerald-500 hover:bg-emerald-600 text-black font-medium px-8 py-6 text-base">
+            <Link href="/contact" className="bg-emerald-500 hover:bg-emerald-600 text-black font-medium px-8 py-6 text-base">
               Contact Us
-            </Button>
-            <Button variant="outline" className="border-gray-700 text-white hover:bg-gray-900 px-8 py-6 text-base">
+            </Link>
+            <Link href="/portfolio"  className="border-gray-700 text-white hover:bg-gray-900 px-8 py-6 text-base">
               View Portfolio
-            </Button>
+            </Link>
           </div>
         </div>
 
@@ -33,9 +33,9 @@ export function HeroSection() {
         </div>
 
         <div className="flex justify-center mt-8">
-          <Button variant="ghost" className="text-emerald-500 hover:text-emerald-400 hover:bg-transparent">
+          <Link href="/about" className="text-emerald-500 hover:text-emerald-400 hover:bg-transparent">
             About us
-          </Button>
+          </Link>
         </div>
       </div>
     </section>
