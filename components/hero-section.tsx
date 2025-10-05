@@ -15,12 +15,12 @@ export function HeroSection() {
             tailored to your individual needs and lifestyle.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/contact" className="bg-emerald-500 hover:bg-emerald-600 text-black font-medium px-8 py-6 text-base">
+            <Link href="/contact"><Button className="bg-emerald-500 hover:bg-emerald-600 text-black font-medium px-8 py-6 text-base">
               Contact Us
-            </Link>
-            <Link href="/portfolio"  className="border-gray-700 text-white hover:bg-gray-900 px-8 py-6 text-base">
+            </Button></Link>
+            <Link href="/portfolio"><Button variant="outline" className="border-gray-700 text-white hover:bg-gray-900 px-8 py-6 text-base">
               View Portfolio
-            </Link>
+            </Button></Link>
           </div>
         </div>
 
@@ -33,9 +33,9 @@ export function HeroSection() {
         </div>
 
         <div className="flex justify-center mt-8">
-          <Link href="/about" className="text-emerald-500 hover:text-emerald-400 hover:bg-transparent">
+          <Link href="/about"><Button variant="ghost" className="text-emerald-500 hover:text-emerald-400 hover:bg-transparent">
             About us
-          </Link>
+          </Button></Link>
         </div>
       </div>
     </section>
