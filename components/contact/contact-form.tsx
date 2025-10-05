@@ -31,7 +31,7 @@ export function ContactForm() {
   return (
     <section className="py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+        <div className="grid grid-cols-1 lg:grid-cols-1 gap-12 lg:gap-16">
           {/* Contact Form */}
           <div className="space-y-6">
             <form onSubmit={handleSubmit} className="space-y-6">
@@ -121,46 +121,6 @@ export function ContactForm() {
             </form>
           </div>
 
-          {/* Contact Info */}
-          <div className="space-y-8">
-            <div>
-              <h3 className="text-xl font-semibold mb-4">Contact Us</h3>
-              <div className="space-y-3">
-                <p className="text-gray-300">+234 706 109 3535</p>
-                <p className="text-gray-300">latiledesigns@gmail.com</p>
-              </div>
-            </div>
-
-            <div>
-              <h3 className="text-xl font-semibold mb-4">Socials</h3>
-              <div className="space-y-3">
-                <a href="#" className="block text-gray-300 hover:text-white transition-colors">
-                  Twitter
-                </a>
-                <a href="#" className="block text-gray-300 hover:text-white transition-colors">
-                  LinkedIn
-                </a>
-                <a href="#" className="block text-gray-300 hover:text-white transition-colors">
-                  Instagram
-                </a>
-                <a href="#" className="block text-gray-300 hover:text-white transition-colors">
-                  Facebook
-                </a>
-              </div>
-            </div>
-
-            <div className="pt-8 border-t border-gray-800">
-              <p className="text-gray-400 text-sm">© 2023</p>
-              <div className="flex space-x-4 mt-2">
-                <a href="#" className="text-gray-400 hover:text-white text-sm transition-colors">
-                  Terms and Conditions
-                </a>
-                <a href="#" className="text-gray-400 hover:text-white text-sm transition-colors">
-                  Privacy Policy
-                </a>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
