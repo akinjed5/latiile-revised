@@ -7,6 +7,11 @@ const inter = Inter({ subsets: ['latin'] });
 export const metadata: Metadata = {
   title: 'Latiile - Furniture Manufacturing & Interior Design Services',
   description: 'Creating beautiful and functional interiors that are tailored to your individual needs and lifestyle.',
+  icons: {
+    icon: '/icons/logo.svg',
+    shortcut: '/icons/logo.svg',
+    apple: '/icons/logo.svg',
+  },
 };
 
 export default function RootLayout({
